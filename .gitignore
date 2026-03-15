@@ -1,0 +1,40 @@
+# 🎮 Game Save - Ignore List 🎮
+
+# Virtual Environment (Where the power-ups live)
+venv/
+env/
+.env
+.venv/
+ENV/
+
+# Python Cache (Temporary Mushrooms)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Django Database (Level progress)
+db.sqlite3
+*.sqlite3
+
+# Node.js (Heavy Goombas)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# React Native / Android / iOS Build Folders (Bowser's Castle)
+ui/android/app/build/
+ui/ios/Pods/
+ui/node_modules/
+.expo/
+.metro/
+
+# System Files (The Hidden Blocks)
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
